@@ -20,7 +20,7 @@ Currently I am invested in building FPGA/Embedded projects.
 - KiCad 10
 - DipTrace
 - MATLAB
-- Python (ML, Data Analysis)
+- Python (ML, Data Analysis, cocotb)
 
 ---
 
